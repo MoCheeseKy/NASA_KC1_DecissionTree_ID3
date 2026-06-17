@@ -1,0 +1,8 @@
+Phase,Experiment,Oversampling,MaxDepth,Actual_Depth,Accuracy,Precision,Recall,F1_Score
+1,Baseline,No,Unlimited,12,0.81,0.2727,0.1385,0.1837
+1,Oversampling Only,Yes,Unlimited,11,0.7957,0.3636,0.4308,0.3944
+2,Oversampling + Depth 3,Yes,3,3,0.7791,0.3542,0.5231,0.4224
+2,Oversampling + Depth 5,Yes,5,5,0.7363,0.3231,0.6462,0.4308
+2,Oversampling + Depth 8,Yes,8,8,0.7862,0.3529,0.4615,0.4
+2,Oversampling + Depth 10,Yes,10,10,0.7957,0.3636,0.4308,0.3944
+2,Oversampling + Depth 12,Yes,12,11,0.7957,0.3636,0.4308,0.3944
